@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:layout_marginBottom="10dp"
+    android:background="@color/card_bg">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+
+        <TextView
+            android:id="@+id/tvBookingRoomName"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Room A - Discussion Pod"
+            android:textSize="17sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/tvBookingStatus"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Pending"
+            android:textStyle="bold"
+            android:textColor="#F59E0B" />
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/tvBookingUser"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Booked by: Student Name"
+        android:textStyle="bold"
+        android:textSize="13sp"
+        android:layout_marginTop="4dp" />
+
+    <TextView
+        android:id="@+id/tvBookingDateTime"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="2026-12-03 • 10:00 - 12:00"
+        android:layout_marginTop="4dp" />
+
+    <TextView
+        android:id="@+id/tvBookingDetails"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Group Study (4 people) • Purpose: Discussion"
+        android:textSize="13sp"
+        android:layout_marginTop="4dp" />
+
+    <TextView
+        android:id="@+id/tvBookingFacilities"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Requested: Projector, Whiteboard"
+        android:textSize="13sp"
+        android:layout_marginTop="4dp"
+        android:layout_marginBottom="10dp" />
+
+    <!-- Student Action: Cancel Pending Booking -->
+    <Button
+        android:id="@+id/btnCancelBooking"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Cancel Booking"
+        android:visibility="gone" />
+
+    <!-- Librarian Actions: Approve / Reject -->
+    <LinearLayout
+        android:id="@+id/layoutBookingAdminActions"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:visibility="gone">
+
+        <Button
+            android:id="@+id/btnApproveBooking"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:layout_marginEnd="6dp"
+            android:text="Approve" />
+
+        <Button
+            android:id="@+id/btnRejectBooking"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:layout_marginStart="6dp"
+            android:text="Reject" />
+    </LinearLayout>
+</LinearLayout>

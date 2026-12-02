@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "431778341985",
+    "project_id": "ruangku-682c3",
+    "storage_bucket": "ruangku-682c3.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:431778341985:android:fd1ad1a96ee156f315f620",
+        "android_client_info": {
+          "package_name": "com.mobappdev.ruangku"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA-JEoF1qGiUauA5ZzPNwTSy9nCjfl8YGY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
